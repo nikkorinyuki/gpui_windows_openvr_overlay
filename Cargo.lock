@@ -1222,7 +1222,28 @@ dependencies = [
 ]
 
 [[package]]
-name = "gpui_openvr_overlay"
+name = "gpui_shared_string"
+version = "0.1.0"
+source = "git+https://github.com/zed-industries/zed?rev=95da82609153baead930e68fd862219dccc39dc1#95da82609153baead930e68fd862219dccc39dc1"
+dependencies = [
+ "schemars",
+ "serde",
+ "smol_str",
+]
+
+[[package]]
+name = "gpui_util"
+version = "0.1.0"
+source = "git+https://github.com/zed-industries/zed?rev=95da82609153baead930e68fd862219dccc39dc1#95da82609153baead930e68fd862219dccc39dc1"
+dependencies = [
+ "anyhow",
+ "log",
+ "rustc-hash",
+ "which",
+]
+
+[[package]]
+name = "gpui_windows_openvr_overlay"
 version = "0.1.0"
 dependencies = [
  "accesskit",
@@ -1247,27 +1268,6 @@ dependencies = [
  "windows-core 0.62.2",
  "windows-numerics 0.3.1",
  "windows-registry",
-]
-
-[[package]]
-name = "gpui_shared_string"
-version = "0.1.0"
-source = "git+https://github.com/zed-industries/zed?rev=95da82609153baead930e68fd862219dccc39dc1#95da82609153baead930e68fd862219dccc39dc1"
-dependencies = [
- "schemars",
- "serde",
- "smol_str",
-]
-
-[[package]]
-name = "gpui_util"
-version = "0.1.0"
-source = "git+https://github.com/zed-industries/zed?rev=95da82609153baead930e68fd862219dccc39dc1#95da82609153baead930e68fd862219dccc39dc1"
-dependencies = [
- "anyhow",
- "log",
- "rustc-hash",
- "which",
 ]
 
 [[package]]
