@@ -1,12 +1,11 @@
 [package]
-name = "gpui_openvr_overlay"
+name = "gpui_windows_openvr_overlay"
 version = "0.1.0"
 description = "A GPUI Windows platform that renders directly to SteamVR OpenVR overlays"
 edition = "2024"
 publish = false
 license = "Apache-2.0"
-repository = "https://github.com/zed-industries/zed"
-homepage = "https://gpui.rs"
+repository = "https://github.com/nikkorinyuki/gpui_windows_openvr_overlay"
 keywords = ["gpui", "openvr", "steamvr", "vr", "windows"]
 categories = ["gui", "game-development"]
 readme = "README.md"
