@@ -6,7 +6,7 @@ mod interaction_demo;
 use gpui::{
     App, AppContext, Bounds, WindowBackgroundAppearance, WindowBounds, WindowOptions, px, size,
 };
-use gpui_openvr_overlay::{OpenVrOverlay, OpenVrOverlayConfig, OpenVrOverlayKind, WindowsPlatform};
+use gpui_windows_openvr_overlay::{OpenVrOverlay, OpenVrOverlayConfig, OpenVrOverlayKind, WindowsPlatform};
 
 use interaction_demo::InteractionDemo;
 

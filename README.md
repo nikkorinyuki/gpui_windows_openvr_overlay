@@ -19,10 +19,10 @@ overlay crate from your fork or release repository:
 ```toml
 [target.'cfg(target_os = "windows")'.dependencies]
 gpui = { git = "https://github.com/zed-industries/zed", rev = "95da82609153baead930e68fd862219dccc39dc1", package = "gpui" }
-gpui_openvr_overlay = { git = "https://github.com/<your-account>/zed", rev = "<release-commit>", package = "gpui_openvr_overlay" }
+gpui_windows_openvr_overlay = { git = "https://github.com/<your-account>/zed", rev = "<release-commit>", package = "gpui_windows_openvr_overlay" }
 ```
 
-Use `gpui_openvr_overlay::WindowsPlatform` as the app's GPUI platform and pass
+Use `gpui_windows_openvr_overlay::WindowsPlatform` as the app's GPUI platform and pass
 it an `OpenVrOverlay` created from `OpenVrOverlayConfig`. The overlay config
 works for both regular overlays and SteamVR dashboard tabs; the handle also
 supports HMD-, controller-, and absolute tracked-space transforms.
@@ -39,7 +39,7 @@ From the Zed workspace root on Windows with the SteamVR runtime installed,
 CMake, LLVM/libclang, and the Visual C++ build tools available:
 
 ```powershell
-cargo run -p gpui_openvr_overlay --example overlay
+cargo run -p gpui_windows_openvr_overlay --example overlay
 ```
 
 Append `-- --dashboard` to create a dashboard tab instead of a regular overlay.
@@ -51,8 +51,8 @@ shows the cursor coordinates received by GPUI.
 ## Attach a panel to a VRChat hand
 
 ```powershell
-cargo run -p gpui_openvr_overlay --example wrist_attachment
-cargo run -p gpui_openvr_overlay --example wrist_attachment -- --left
+cargo run -p gpui_windows_openvr_overlay --example wrist_attachment
+cargo run -p gpui_windows_openvr_overlay --example wrist_attachment -- --left
 ```
 
 The example asks OpenVR for the selected left- or right-hand controller and
@@ -97,7 +97,7 @@ overlay. Dashboard overlays also create a thumbnail handle; set its icon with
 
 ## Notes
 
-- `gpui_openvr_overlay` is a separate backend crate and does not replace
+- `gpui_windows_openvr_overlay` is a separate backend crate and does not replace
   `gpui_windows` in the workspace's default `gpui_platform` selection. An app
   using this backend must construct `WindowsPlatform` directly, as the sample
   does.
