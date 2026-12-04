@@ -19,7 +19,7 @@ overlay crate from your fork or release repository:
 ```toml
 [target.'cfg(target_os = "windows")'.dependencies]
 gpui = { git = "https://github.com/zed-industries/zed", rev = "95da82609153baead930e68fd862219dccc39dc1", package = "gpui" }
-gpui_windows_openvr_overlay = { git = "https://github.com/<your-account>/zed", rev = "<release-commit>", package = "gpui_windows_openvr_overlay" }
+gpui_windows_openvr_overlay = { git = "https://github.com/nikkorinyuki/gpui_windows_openvr_overlay", package = "gpui_windows_openvr_overlay" }
 ```
 
 Use `gpui_windows_openvr_overlay::WindowsPlatform` as the app's GPUI platform and pass
